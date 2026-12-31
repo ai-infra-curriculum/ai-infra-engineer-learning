@@ -428,6 +428,8 @@ pip install shap       # Model explainability
 - **Dynatrace:** https://www.dynatrace.com/
 - **Honeycomb:** https://www.honeycomb.io/
 - **Lightstep:** https://lightstep.com/
+- **LogBrew:** https://logbrew.co/
+  - Application monitoring, error tracking, log management, OpenTelemetry distributed tracing, and an MCP server for AI coding agents with a generous free tier.
 
 ### Open Source Alternatives
 
